@@ -1,4 +1,4 @@
-# llm-eval-harness-from-scratch
+# llm-evals-from-scratch
 
 Build an LLM evaluation harness from scratch, one chapter at a time, with the Python standard library only.
 
