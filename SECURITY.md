@@ -6,7 +6,7 @@ This repository is a learning workbench, not a production system. There is no re
 
 Please do not open a public issue for a security problem. Use GitHub private reporting instead:
 
-1. Open the [Security tab](https://github.com/ahmedbadawy4/llm-eval-harness-from-scratch/security).
+1. Open the [Security tab](https://github.com/ahmedbadawy4/llm-evals-from-scratch/security).
 2. Choose **Report a vulnerability**.
 3. Describe the problem and how to reproduce it.
 
