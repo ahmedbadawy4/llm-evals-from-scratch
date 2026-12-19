@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Build an LLM evaluation harness from scratch, chapter by chapter, with the Python standard library only"
 readme = "README.md"
 requires-python = ">=3.12"
-license = "MIT"
+license = "AGPL-3.0-only"
 license-files = ["LICENSE"]
 authors = [{ name = "Ahmed Badawy" }]
 dependencies = []
