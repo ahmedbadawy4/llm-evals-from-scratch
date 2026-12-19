@@ -1,0 +1,24 @@
+{"id": "tkt-01", "input": "I was charged twice for my March invoice.", "expected": "billing", "tags": ["billing"], "split": "dev"}
+{"id": "tkt-02", "input": "Please send me a refund for the annual plan.", "expected": "billing", "tags": ["billing"], "split": "dev"}
+{"id": "tkt-03", "input": "The price on my invoice does not match the quote.", "expected": "billing", "tags": ["billing"], "split": "dev"}
+{"id": "tkt-04", "input": "My payment was declined but the money left my card.", "expected": "billing", "tags": ["billing"], "split": "dev"}
+{"id": "tkt-05", "input": "Can I get the receipt for last month?", "expected": "billing", "tags": ["billing"], "split": "test"}
+{"id": "tkt-06", "input": "Why did my billing date change?", "expected": "billing", "tags": ["billing"], "split": "dev"}
+{"id": "tkt-07", "input": "The export button crashes the app every time.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-08", "input": "I get an error 500 when I save a report.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-09", "input": "The dashboard is broken after the update.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-10", "input": "Uploading a file fails with a timeout.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-11", "input": "The page is blank on Safari.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-12", "input": "Search is not working for names with accents.", "expected": "bug", "tags": ["bug"], "split": "dev"}
+{"id": "tkt-13", "input": "I cannot log in after changing my password.", "expected": "account", "tags": ["account"], "split": "dev"}
+{"id": "tkt-14", "input": "Please reset my password.", "expected": "account", "tags": ["account"], "split": "dev"}
+{"id": "tkt-15", "input": "How do I change the email address on my account?", "expected": "account", "tags": ["account"], "split": "dev"}
+{"id": "tkt-16", "input": "I need to close my account.", "expected": "account", "tags": ["account"], "split": "dev"}
+{"id": "tkt-17", "input": "I forgot which email I signed up with.", "expected": "account", "tags": ["account"], "split": "test"}
+{"id": "tkt-18", "input": "My login link expired.", "expected": "account", "tags": ["account"], "split": "dev"}
+{"id": "tkt-19", "input": "It would be great to export to Excel.", "expected": "feature", "tags": ["feature"], "split": "dev"}
+{"id": "tkt-20", "input": "Please add dark mode.", "expected": "feature", "tags": ["feature"], "split": "dev"}
+{"id": "tkt-21", "input": "Do you have support for single sign-on?", "expected": "feature", "tags": ["feature"], "split": "test"}
+{"id": "tkt-22", "input": "I wish the report could be scheduled.", "expected": "feature", "tags": ["feature"], "split": "dev"}
+{"id": "tkt-23", "input": "A feature to tag customers would help.", "expected": "feature", "tags": ["feature"], "split": "dev"}
+{"id": "tkt-24", "input": "Could you add a way to sort by date?", "expected": "feature", "tags": ["feature"], "split": "test"}

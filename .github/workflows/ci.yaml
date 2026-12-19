@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Install
+        run: pip install -e ".[dev]"
+
+      # The steps below run even when an earlier one failed, so one run shows every problem.
+      - name: Lint and format
+        if: ${{ !cancelled() }}
+        run: |
+          ruff check .
+          ruff format --check .
+
+      - name: Type check
+        if: ${{ !cancelled() }}
+        run: mypy
+
+      - name: Test
+        if: ${{ !cancelled() }}
+        run: pytest
+
+      - name: Run the demos
+        if: ${{ !cancelled() }}
+        run: |
+          python -m evalkit demo triage > /dev/null
+          python -m evalkit demo policy > /dev/null
